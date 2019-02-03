@@ -41,3 +41,6 @@ BootLoader reconfiguration required after these actions.
 For Arch Linux Default Grub use:
 
 `grub-mkconfig -o /boot/grub/grub.cfg`
+
+
+https://github.com/IvanKowalsky/LinuxTypeZ/wiki/Compile-and-Installation
