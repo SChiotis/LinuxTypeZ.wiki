@@ -1,7 +1,6 @@
 1. Download Kernel Sources
 
 `git clone https://github.com/IvanKowalsky/LinuxTypeZ`
-`make nconfig`
 
 2. Configure Linux Kernel (Configuration Suitable For the Subject CPUs already applied)
 
