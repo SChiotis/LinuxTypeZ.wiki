@@ -15,15 +15,20 @@
 5. Create a WorkDir:
 
 `mkdir ../Package`
+
 `mkdir -P ../Package/usr/lib/modules`
+
 `mkdir -p ../Package/etc/udev/rules.d/`
+
 `mkdir ../Package/boot`
 
 6. Copy Generated Compiled Data to WorkDir
 Optional Set your preferred name depending by your distro.
 
 `cp arch/x86/boot/bzImage ../Package/boot/vmlinuz-linux`
+
 `cp 90-dirty-flash.rules ../Package/etc/udev/rules.d/`
+
 `make INSTALL_MOD_PATH=../Package/usr modules_install`
 
 Your Compiled files are all set to ../Package Directory.
